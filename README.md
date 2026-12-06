@@ -48,5 +48,5 @@ Code: MIT licence (see `LICENSE`). Data, figures and hardware files: CC BY 4.0.
 
 ## Contact
 
-- Code and data: Junaed Ahmed Antor, College of Mechanical Engineering, Yangzhou University, mh24142@stu.yzu.edu.cn
+- Code and data: Junaed Ahmed Antor, College of Mechanical Engineering, Yangzhou University, mh24142@stu.yzu.edu.cn, junaedm333@gmail.com
 - Corresponding author: Qingzhen Han, College of Mechanical Engineering, Yangzhou University, hanqzh@yzu.edu.cn
