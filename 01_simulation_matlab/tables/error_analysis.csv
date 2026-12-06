@@ -1,0 +1,15 @@
+quantity,mean,std,ci95_low,ci95_high
+pct_reduction_force_100Hz,98.237,0.42373,97.417,99.031
+pct_reduction_force_fr,73.198,3.4861,66.067,79.534
+fn_isolator_Hz,9.9907,0.57987,8.8237,11.083
+fn_bolted_Hz,149.66,11.911,126.66,171.02
+numerical_error_expm_vs_analytic_max_pct,22.65,,,
+numerical_error_simulink_ode4_vs_analytic_max_pct,0.001892,,,
+board_mount_amplification_pct_at_23.3Hz,0.02413,,,
+board_mount_amplification_pct_at_50Hz,0.1112,,,
+board_mount_amplification_pct_at_100Hz,0.4464,,,
+board_mount_amplification_pct_at_150Hz,1.01,,,
+board_mount_amplification_pct_at_184Hz,1.528,,,
+sensor_quantisation_lsb_mps2,0.0005986,,,
+sensor_quantisation_rms_mps2,0.0001728,,,
+sensor_noise_rms_mps2,0.053,,,

@@ -1,0 +1,7 @@
+parameter,change_pct_rms_FT_for_plus10pct,change_pct_rms_FT_for_minus10pct,normalised_sensitivity_rms_FT,normalised_sensitivity_fn
+"mass m",-9.046,11.48,-1.026,-0.5031
+"stiffness k",10.31,-9.935,1.012,0.5006
+"damping ratio zeta",3.526,-3.328,0.3427,0
+"2 f_line force amplitude",0.6774,-0.6168,0.06471,0
+"rotor unbalance (G grade)",9.38,-9.319,0.935,0
+"speed (rpm)",-8.65,12.27,-1.046,0

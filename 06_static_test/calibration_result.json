@@ -1,0 +1,64 @@
+{
+  "offset_m_s2": {
+    "x": 0.1857,
+    "y": -0.1276,
+    "z": 5.9828
+  },
+  "offset_g0": {
+    "x": 0.0189,
+    "y": -0.013,
+    "z": 0.6101
+  },
+  "gain_logged_over_true": {
+    "x": 1.007,
+    "y": 0.9991,
+    "z": 1.0278
+  },
+  "fit_rms_residual_m_s2": 0.00049,
+  "calibrated_static_magnitudes_m_s2": [
+    9.806,
+    9.807,
+    9.806,
+    9.806,
+    9.806,
+    9.807,
+    9.808,
+    9.807,
+    9.805,
+    9.806,
+    9.807,
+    9.807,
+    9.807,
+    9.807,
+    9.807,
+    9.806,
+    9.807,
+    9.807
+  ],
+  "leave_one_orientation_out_max_change": {
+    "offset_m_s2": 0.157,
+    "gain": 0.028
+  },
+  "vehicle_recordings": {
+    "Camry_Hybrid_Normal_01": {
+      "logged_mean_magnitude_m_s2": 16.202,
+      "calibrated_mean_magnitude_g0": 1.02
+    },
+    "Camry_Hybrid_Normal_02": {
+      "logged_mean_magnitude_m_s2": 16.209,
+      "calibrated_mean_magnitude_g0": 1.02
+    },
+    "Camry_Hybrid_Normal_03": {
+      "logged_mean_magnitude_m_s2": 16.179,
+      "calibrated_mean_magnitude_g0": 1.016
+    },
+    "Camry_Hybrid_Normal_04": {
+      "logged_mean_magnitude_m_s2": 16.153,
+      "calibrated_mean_magnitude_g0": 1.016
+    },
+    "Camry_Hybrid_Normal_05": {
+      "logged_mean_magnitude_m_s2": 16.148,
+      "calibrated_mean_magnitude_g0": 1.015
+    }
+  }
+}

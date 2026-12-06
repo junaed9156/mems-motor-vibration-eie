@@ -1,0 +1,3 @@
+mount,fn_Hz,fn_damped_Hz,accelerance_peak_Hz,T_max,T_at_23p3Hz,T_at_100Hz,T_at_200Hz
+"Bolted (baseline)",150,149.8,149.7,10.06,1.025,1.791,1.278
+"Isolator (proposed)",10,9.887,10.21,3.513,0.2721,0.03193,0.01524

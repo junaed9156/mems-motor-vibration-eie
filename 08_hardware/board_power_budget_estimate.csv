@@ -1,0 +1,6 @@
+Load,Supply_V,Current_mA,Source,Power_mW
+"ESP32-WROOM-32D (CPU 240 MHz, radio idle)",3.3,50.0,estimate,165.0
+ESP32 WiFi/BT active peak,3.3,240.0,"estimate, peaks",792.0
+MPU-6050 (accel + gyro),3.3,3.8,datasheet-typical,12.5
+INA219,3.3,1.0,datasheet-typical,3.3
+LED1 via 330 ohm,3.3,3.9,"computed, Vf ~ 2.0 V assumed",12.9

@@ -1,0 +1,17 @@
+mount,fault,method,TPR_at_threshold,FPR_at_threshold,AUC,balanced_accuracy,windows_per_class
+"Bolted (baseline)","bearing 0.5 mm",baseline,1,0.01667,0.9997,0.9917,60
+"Bolted (baseline)","bearing 0.5 mm",proposed,1,0.01667,1,0.9917,60
+"Bolted (baseline)","bearing 1.0 mm",baseline,1,0.01667,1,0.9917,60
+"Bolted (baseline)","bearing 1.0 mm",proposed,1,0.01667,1,0.9917,60
+"Bolted (baseline)","eccentricity 0.05 mm",baseline,0.1833,0.01667,0.6083,0.5833,60
+"Bolted (baseline)","eccentricity 0.05 mm",proposed,1,0.01667,1,0.9917,60
+"Bolted (baseline)","eccentricity 0.10 mm",baseline,0.3167,0.01667,0.6989,0.65,60
+"Bolted (baseline)","eccentricity 0.10 mm",proposed,1,0.01667,1,0.9917,60
+"Isolator (proposed)","bearing 0.5 mm",baseline,1,0.01667,1,0.9917,60
+"Isolator (proposed)","bearing 0.5 mm",proposed,0,0.01667,0.5647,0.4917,60
+"Isolator (proposed)","bearing 1.0 mm",baseline,1,0.01667,1,0.9917,60
+"Isolator (proposed)","bearing 1.0 mm",proposed,0.9667,0.01667,0.9978,0.975,60
+"Isolator (proposed)","eccentricity 0.05 mm",baseline,0.3333,0.01667,0.6667,0.6583,60
+"Isolator (proposed)","eccentricity 0.05 mm",proposed,1,0.01667,1,0.9917,60
+"Isolator (proposed)","eccentricity 0.10 mm",baseline,0.3333,0.01667,0.6667,0.6583,60
+"Isolator (proposed)","eccentricity 0.10 mm",proposed,1,0.01667,1,0.9917,60
