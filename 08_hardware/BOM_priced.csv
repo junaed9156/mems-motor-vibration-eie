@@ -1,0 +1,27 @@
+No,Designator,Value,Manufacturer_part,Manufacturer,LCSC_part,Qty,Unit_price_USD,Line_total_USD,Price_source
+1,"C2,C3",22uF,TCC0805X5R226K100FT,CCTC(三环),C380336,2,0.0237,0.0474,LCSC lowest listed price
+2,C4,22uF,C0603X5R226M100NT,SANYEAR(叁叶源),C466784,1,0.02,0.02,estimate (part no longer listed)
+3,C7,10uF,GRM188B30J106KE47D,muRata(村田),C393030,1,0.0096,0.0096,LCSC lowest listed price
+4,"C10,C11,C12,C14",100nF,CL05A104KA5NNND,SAMSUNG(三星),C424365,4,0.0009,0.0036,LCSC lowest listed price
+5,C15,2.2nF,0603B222K500CT,Walsin(华新科),C93190,1,0.0038,0.0038,LCSC lowest listed price
+6,C16,100nF,CL10B104KA8NNNC,SAMSUNG(三星),C1590,1,0.003,0.003,LCSC lowest listed price
+7,C18,10nF,AC0603KRX7R9BB103,YAGEO(国巨),C149618,1,0.0062,0.0062,LCSC lowest listed price
+8,CN4,HC-HA-2AWT,HC-HA-2AWT,HCTL(华灿天禄),C2845727,1,0.0486,0.0486,LCSC lowest listed price
+9,L1,1uH,YXNAE5020-1R0N,宇鑫科技,C241560,1,0.05,0.05,estimate (part no longer listed)
+10,LED1,E6C0805SEAC1UDA,E6C0805SEAC1UDA,ekinglux(亿晶源),C375457,1,0.0091,0.0091,LCSC lowest listed price
+11,P1,HEADER_1*4P,HEADER_1*4P,,C9900003200,1,0.02,0.02,estimate (part no longer listed)
+12,"R1,R2",10kΩ,TC0525F1002T5G,UNI-ROYAL(厚声),C2988949,2,0.0044,0.0088,LCSC lowest listed price
+13,R3,330Ω,0805W8D3300T5E,UNI-ROYAL(厚声),C407460,1,0.0041,0.0041,LCSC lowest listed price
+14,R5,732kΩ,ERJ6ENF7323V,PANASONIC(松下),C416865,1,0.0059,0.0059,LCSC lowest listed price
+15,R6,100kΩ,RTT051003FTP,RALEC(旺诠),C103905,1,0.0027,0.0027,LCSC lowest listed price
+16,R9,100mΩ,FBF25FPPR100-00L,PSA(信昌电陶),C183283,1,0.0333,0.0333,LCSC lowest listed price
+17,"R10,R11",4.7kΩ,RMS04FT4701,大毅科技,C208893,2,0.0011,0.0022,LCSC lowest listed price
+18,"SW4,SW5",TS3425BA,TS3425BA,SHOU HAN(首韩),C2681476,2,0.0148,0.0296,LCSC lowest listed price
+19,U1,ESP32-WROOM-32D-H4,ESP32-WROOM-32D-H4,ESPRESSIF(乐鑫),C3013936,1,2.9237,2.9237,LCSC lowest listed price
+20,U5,TPS61023DRLR,TPS61023DRLR,TI(德州仪器),C919459,1,0.1532,0.1532,LCSC lowest listed price
+21,U6,INA219BIDR,INA219BIDR,TI(德州仪器),C2155799,1,0.5519,0.5519,LCSC lowest listed price
+22,U7,MPU-6050,MPU-6050,TDK InvenSense(应美盛),C24112,1,16.3965,16.3965,LCSC lowest listed price
+23,U9,AMS1117-3.3,AMS1117-3.3,UMW(友台半导体),C347256,1,0.023,0.023,LCSC lowest listed price
+,PCB,"4-layer FR-4, 50 mm round",,JLCPCB,,1,0.4,0.4,"JLCPCB prototype price, USD 2 per 5 boards (4-layer, up to 50x50 mm)"
+,,TOTAL node (components + board),,,,,,20.76,without assembly and shipping
+,,External FT232RL USB-UART adapter,,,,1,2-4,2-4,"typical retail price, not part of the board"
