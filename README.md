@@ -36,7 +36,7 @@ All fault results in the paper are simulated with assumed force amplitudes and m
 
 `E_bearing_nominal.csv` holds the nominal bearing AUCs used in Fig. 11(a).
 
-Requirements: Python 3.10 or later with `numpy`, `scipy`, `pandas`, `matplotlib` (`pip install -r requirements.txt`). The MATLAB scripts were run in MATLAB R2025a and GNU Octave 8.4.
+Requirements: Python 3.10 or later with `numpy`, `scipy`, `pandas`, `matplotlib` (`pip install -r requirements.txt`). The MATLAB scripts were written for MATLAB R2025a with Simulink and were also run in GNU Octave 8.4.
 
 ## Vehicle and static-test files
 
