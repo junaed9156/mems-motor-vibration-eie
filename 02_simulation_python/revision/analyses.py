@@ -1,7 +1,7 @@
 """New simulations for the EiE revision (Reviewer 1 major issues 1-3, minor issue 1).
 
 Uses simmodel.py (verified port of motor_study.m). Results -> 03_revision_results/*.csv
-Usage: python analyses.py A|B|B2|C|D
+Usage: python analyses.py A|B|B2|C|D|E
 """
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
@@ -137,3 +137,21 @@ if __name__ == '__main__' and sys.argv[1] == 'D':
                                 for e in (0.05 / 0.3 * 100, 0.10 / 0.3 * 100) for r in range(10)])
     pd.DataFrame(res).to_csv(OUT + 'D_ecc_nominal.csv', index=False)
     print('D done')
+
+# ---------- E: nominal bearing defects at the two nominal mounts (bearing rows of Fig. 11(a)) ----------
+def taskE(args):
+    mname, mount, rep = args
+    base = 6060 + 100 * rep + (0 if mname == 'stiff' else 3)
+    N = windows(mount, dict(type='normal'), NW, base)
+    rows = []
+    for k, idx in (('D1', 0), ('D2', 1)):
+        F = windows(mount, dict(type='bearing', idx=idx), NW, base + 1 + idx)
+        rows.append(dict(mount=mname, fault=k, rep=rep, Lo=auc(F[:, 0], N[:, 0]), Ro=auc(F[:, 1], N[:, 1])))
+    return rows
+
+if __name__ == '__main__' and sys.argv[1] == 'E':
+    mounts = [('stiff', dict(fn=150., zeta=0.05)), ('compliant', dict(fn=10., zeta=0.15))]
+    with Pool(2) as pool:
+        res = pool.map(taskE, [(n, m, r) for (n, m) in mounts for r in range(10)])
+    pd.DataFrame([x for rr in res for x in rr]).to_csv(OUT + 'E_bearing_nominal.csv', index=False)
+    print('E done')

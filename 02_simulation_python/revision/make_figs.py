@@ -48,7 +48,9 @@ for mount, mlab in (('stiff', 'Stiff'), ('compliant', 'Compliant')):
     axa.text(-0.5, (y0 + y - 1) / 2, mlab, rotation=90, va='center', ha='center', transform=axa.get_yaxis_transform())
     y += 0.6
 axa.set_yticks(yt); axa.set_yticklabels(yl, fontsize=6.8); axa.invert_yaxis()
-axa.set_xlim(0.5, 1.0); axa.set_xticks([0.5, 0.75, 1.0]); axa.set_xticklabels(['0.5', '0.75', '1'])
+axa.set_xlim(0.38, 1.0); axa.set_xticks([0.5, 0.75, 1.0]); axa.set_xticklabels(['0.5', '0.75', '1'])
+axa.axvline(0.5, color='#999999', lw=0.6, ls=':', zorder=0)
+axa.text(0.5, 1.005, 'chance', transform=axa.get_xaxis_transform(), ha='center', va='bottom', fontsize=6.0, color='#555555')
 axa.set_xlabel('Area under ROC curve'); axa.tick_params(axis='y', length=0)
 axa.text(0.5, -0.3, '(a)', transform=axa.transAxes, ha='center', fontsize=8)
 for k, (key, lab) in enumerate((('D1', 'D1'), ('D2', 'D2'))):

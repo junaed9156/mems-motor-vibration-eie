@@ -31,10 +31,10 @@ All fault results in the paper are simulated with assumed force amplitudes and m
 | `python analyses.py B2` | `B2_static_known_load.csv` | Static eccentricity with the load known |
 | `python analyses.py C` | `C_aliasing.csv` | Continuous filter vs. sampling before the digital filter, with and without a housing mode |
 | `python analyses.py D` | `D_ecc_nominal.csv` | Static vs. dynamic eccentricity at the nominal mounts (Fig. 11(a)) |
+| `python analyses.py E` | `E_bearing_nominal.csv` | Bearing defects D1 and D2 at the nominal mounts (Fig. 11(a)) |
+| `python ablation_fig11.py` | `G_ablation_fig11.csv` | Matched-seed check of the Fig. 11(b) dips: the five seed sets at 100 Hz and 200 Hz with and without F2 or F4 (Sec. VI.D, response R1.5) |
 | `python sens_F2.py` | `F_sensitivity_F2.csv` | F2 scaled by 0.25 and 4, and load-independent F2 |
 | `python make_figs.py` | `figures/fig11_rev.*`, `figures/fig12_rev.*` | Figures |
-
-`E_bearing_nominal.csv` holds the nominal bearing AUCs used in Fig. 11(a).
 
 Requirements: Python 3.10 or later with `numpy`, `scipy`, `pandas`, `matplotlib` (`pip install -r requirements.txt`). The MATLAB scripts were written for MATLAB R2025a with Simulink and were also run in GNU Octave 8.4.
 
