@@ -19,7 +19,7 @@ All fault results in the paper are simulated with assumed force amplitudes and m
 | `06_static_test/` | 18 static recordings (six orientations x 3: posX, negX, posY, negY, posZ, negZ), `calibrate_static.py`, its output `calibration_result.json` and `orientation_summary.csv` | Sections V and VI.E |
 | `07_firmware/vehicle_logger/` | PlatformIO source and the compiled `firmware.bin` used for the vehicle and static recordings (+-8 g, +-500 deg/s, DLPF_CFG = 6, SMPLRT_DIV = 9, 100 Hz, 115 200 baud) | Section V |
 | `07_firmware/static_test_tool/` | Firmware and Python recorder written for the static test (raw counts, selectable range) | Static test procedure |
-| `08_hardware/` | BOM, priced BOMs (`BOM_priced.csv`: LCSC prices checked 10 December 2026, node about USD 22 without assembly and shipping; `BOM_Pricelist.xlsx`: whole-board quote of RMB 140, about USD 20, with estimated per-part allocation), pick-and-place file, Gerber files (EasyEDA Pro) and board photos of the 50 mm round four-layer node | Section III.A |
+| `08_hardware/` | BOM, priced BOMs (`BOM_priced.csv`: LCSC prices checked 10 December 2026, node about USD 22 without assembly and shipping; `BOM_Pricelist.xlsx`: whole-board quote of RMB 140 with estimated per-part allocation), pick-and-place file, Gerber files (EasyEDA Pro) and board photos of the 50 mm round four-layer node | Section III.A |
 
 ## Revised studies (`02_simulation_python/revision/`)
 
