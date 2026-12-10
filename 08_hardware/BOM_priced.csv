@@ -17,11 +17,11 @@ No,Designator,Value,Manufacturer_part,Manufacturer,LCSC_part,Qty,Unit_price_USD,
 16,R9,100mΩ,FBF25FPPR100-00L,PSA(信昌电陶),C183283,1,0.0333,0.0333,LCSC lowest listed price
 17,"R10,R11",4.7kΩ,RMS04FT4701,大毅科技,C208893,2,0.0011,0.0022,LCSC lowest listed price
 18,"SW4,SW5",TS3425BA,TS3425BA,SHOU HAN(首韩),C2681476,2,0.0148,0.0296,LCSC lowest listed price
-19,U1,ESP32-WROOM-32D-H4,ESP32-WROOM-32D-H4,ESPRESSIF(乐鑫),C3013936,1,2.9237,2.9237,LCSC lowest listed price
+19,U1,ESP32-WROOM-32D-H4,ESP32-WROOM-32D-H4,ESPRESSIF(乐鑫),C3013936,1,2.9237,2.9237,LCSC listed price (out of stock when checked)
 20,U5,TPS61023DRLR,TPS61023DRLR,TI(德州仪器),C919459,1,0.1532,0.1532,LCSC lowest listed price
-21,U6,INA219BIDR,INA219BIDR,TI(德州仪器),C2155799,1,0.5519,0.5519,LCSC lowest listed price
-22,U7,MPU-6050,MPU-6050,TDK InvenSense(应美盛),C24112,1,16.3965,16.3965,LCSC lowest listed price
+21,U6,INA219BIDR,INA219BIDR,TI(德州仪器),C2155799,1,1.8516,1.8516,"LCSC lowest listed price (1,000+ break; USD 2.60 for one piece)"
+22,U7,MPU-6050,MPU-6050,TDK InvenSense(应美盛),C24112,1,16.3485,16.3485,LCSC lowest listed price
 23,U9,AMS1117-3.3,AMS1117-3.3,UMW(友台半导体),C347256,1,0.023,0.023,LCSC lowest listed price
 ,PCB,"4-layer FR-4, 50 mm round",,JLCPCB,,1,0.4,0.4,"JLCPCB prototype price, USD 2 per 5 boards (4-layer, up to 50x50 mm)"
-,,TOTAL node (components + board),,,,,,20.76,without assembly and shipping
+,,TOTAL node (components + board),,,,,,22.01,without assembly and shipping; LCSC prices checked 10 December 2026
 ,,External FT232RL USB-UART adapter,,,,1,2-4,2-4,"typical retail price, not part of the board"
